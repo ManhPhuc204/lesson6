@@ -1,0 +1,9 @@
+<%- include('../partials/header') %>
+<h1>Edit Supplier</h1>
+<form action="/suppliers/<%= supplier._id %>?_method=PUT" method="POST">
+  <label>Name: <input name="name" value="<%= supplier.name %>" required></label><br>
+  <label>Address: <input name="address" value="<%= supplier.address %>"></label><br>
+  <label>Phone: <input name="phone" value="<%= supplier.phone %>"></label><br>
+  <button type="submit">Save</button>
+</form>
+<%- include('../partials/footer') %>
